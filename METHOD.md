@@ -11,6 +11,12 @@ How a take gets made. Not a growth plan. No cadence, no first-hour window, no re
    or I build my own out of them plus what I know from the work.
 4. **Write it short.** First person. Own opinion. The take, not the event.
 
+## The 12 are research, not the opinion
+
+The 12 opinions are what other people said. They are evidence. The post is what I feel
+about the thing after reading them. Do not hand me someone else's sentence and call it mine.
+If one of the 12 says it better than I would, say so and quote it as theirs.
+
 ## Where the 12 come from
 
 - Hacker News threads (via the Algolia API) for tech, AI, policy.
